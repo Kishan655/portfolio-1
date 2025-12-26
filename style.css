@@ -1,0 +1,297 @@
+:root {
+    --bg-color: #473c3e;
+    --surface-color: #0a0a0ac2;
+    --text-color: #cfcccc;
+    --muted-text: #4a4040;
+    --accent-color: #1d0909;
+}
+html {
+    scroll-behavior: smooth;
+}
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Inter",
+        "Segoe UI", sans-serif;
+      background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6 rem;
+
+}
+.container{
+
+    max-width: 1260px;
+
+    width: 100%;
+
+    margin: 0 auto;
+
+}
+
+.navbar{
+
+    display: flex;
+
+    justify-content: space-between;
+
+    padding: 1rem;
+}
+.nav-items{
+
+    max-width: 250px;
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+}
+.nav-items a{
+
+    text-decoration: none;
+
+}
+.nav-logo{
+
+    font-size: 1.5rem;
+
+    font-weight: bolder;
+
+    color: white;
+
+}
+.left-section h3{
+
+    font-size: 1.5rem;
+
+    font-weight: 500;
+
+}
+.left-section h1{
+
+    font-size: 6.25rem;
+
+    line-height: 1.1;
+
+}
+left-section .left-button{
+
+    position: relative;
+
+    display: inline-block;
+
+}
+left-section .right-button{
+
+    position: relative;
+
+    display: inline-block;
+
+}
+.left-section .left-button button{
+
+    padding: 1rem 2rem;
+
+    background-color: transparent;
+
+    border: 1px solid var(--accent-color);
+
+    border-radius: 7px;
+
+    color: var(--accent-color);
+
+    transition: all 0.3s ease;
+
+}
+
+.left-section .left-button .button-rectangle{
+
+    width: 100%;
+
+    height: 100%;
+
+    background-color:var(--muted-text);
+
+    position: absolute;
+
+    top: 0;
+
+    right: 0;
+
+    z-index: -1;
+
+    border-radius: 7px;
+
+    top: 10%;
+
+    left: 5%;
+
+
+
+}
+.left-section .right-button button{
+
+    padding: 1rem 2rem;
+
+    background-color: transparent;
+
+    border: 1px solid var(--accent-color);
+
+    border-radius: 7px;
+
+    color: var(--accent-color);
+
+    transition: all 0.3s ease;
+}
+.left-section .right-button .button-rectangle{
+
+    width: 100%;
+
+    height: 100%;
+
+    background-color:var(--muted-text);
+
+    position: absolute;
+
+    top: 0;
+
+    right: 0;
+
+    z-index: -1;
+
+    border-radius: 7px;
+
+    top: 10%;
+
+    left: 5%;
+
+
+
+}
+.right-section .right-images{
+
+    
+    size: 100px;
+    display: flex;
+    position: relative;
+
+}
+img{
+    height: 500px;
+    width: 400px;
+}
+
+.right-section{
+
+flex: 1;
+
+}
+.hero-section{
+
+    display: flex;
+
+    align-items: center;
+
+    margin-top: 6rem;
+
+}
+
+.left-section{
+
+flex:2;
+
+color: var(--accent-color);
+
+}
+
+.left-section h3{
+
+    font-size: 1.5rem;
+
+    font-weight: 500;
+
+}
+
+.left-section h1{
+
+    font-size: 6.25rem;
+
+    line-height: 1.1;
+
+}
+
+
+.left-section .left-button button:hover{
+
+    transform: translate(5%,5%);
+
+}
+.left-section .right-button button:hover{
+
+    transform: translate(5%,5%);
+
+}
+
+.projects-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    
+    gap: var(--spacing-md);
+}
+
+.project-card {
+    
+    background-color: var(--surface-color);
+    
+    padding: var(--spacing-md);
+    
+    border-radius: var(--border-radius);
+}
+
+.project-card h4 {
+
+    
+    margin-top: 0;
+    
+    margin-bottom: var(--spacing-xs);
+}
+
+.project-card p {
+
+    color: var(--muted-text);
+}
+.footer {
+
+    background-color: var(--surface-color);
+    
+    text-align: center;
+    
+    padding: var(--spacing-md);
+}
+
+.footer p {
+
+    margin: var(--spacing-xs) 0;
+    
+    color: var(--muted-text);
+}
+
+
+
+
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: var(--spacing-sm);
+    }
+
+    .hero h2 {
+        font-size: 2.2rem;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
